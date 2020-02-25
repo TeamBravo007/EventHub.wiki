@@ -1,13 +1,16 @@
 # Software Requirements Specification
 
 ## EventHub
-### SYED SHAKIB-UR-RAHMAN-1712265642,Md.Riajul Alam Khan-1713098642, Shuvo Jyati Das-1721786042
- February 2020
+SYED SHAKIB-UR-RAHMAN-1712265642
+Md.Riajul Alam Khan-1713098642
+Shuvo Jyati Das-1721786042
+
 
 
 ## Contents
 
-1 Introduction 1
+1 Introduction
+
 
 1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
 
@@ -19,7 +22,8 @@
 
 1.5 Risk Definition . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
 
-2 Overall Description 2
+2 Overall Description
+
 
 2.1 User Classes and Characteristics . . . . . . . . . . . . . . . . . . 2
 
@@ -31,7 +35,8 @@
 
 2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
 
-3 Requirements 3
+3 Requirements
+
 
 3.1 Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . 3
 
