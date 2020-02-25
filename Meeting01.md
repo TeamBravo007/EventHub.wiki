@@ -27,8 +27,9 @@ Decisions: Next one week we will work on code standard, programming language and
 
 Actions:
  
-       Action	                    Allocated Team Members	        Deadline
-GitHub team formation	                     MK	                       18-02-2020
-Slack and Trello team formation	             SS	                       18-02-202
-Language Selection	                Sl,SD,SS,MK 	               21-02-2020
+GitHub team formation---MK---18-02-2020 (Deadline)
+
+Slack and Trello team formation---SS---18-02-202 (Deadline)
+
+Language Selection---Sl,SD,SS,MK---21-02-2020 (Deadline)
 
