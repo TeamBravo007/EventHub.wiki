@@ -6,24 +6,41 @@
 
 
 ## Contents
+
 1 Introduction 1
+
 1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+
 1.2 Intended Audience . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+
 1.3 Intended Use . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+
 1.4 Product Scope . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+
 1.5 Risk Definition . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+
 2 Overall Description 2
+
 2.1 User Classes and Characteristics . . . . . . . . . . . . . . . . . . 2
+
 2.2 User Needs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+
 2.3 Operating Environment . . . . . . . . . . . . . . . . . . . . . . . 3
+
 2.4 Constraints . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+
 2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+
 3 Requirements 3
+
 3.1 Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . 3
+
 3.2 Non Functional Requirements . . . . . . . . . . . . . . . . . . . . 4
 
 
 ## 1 Introduction
+
+
 ### 1.1 Purpose
 This document is the Software Requirements Specification (SRS) for web-based
 EventHub. The purpose of this document is to build an online system to arrange
@@ -60,6 +77,8 @@ Security systems need database storage just like many other applications.
 
 
 ## 2 Overall Description
+
+
 ### 2.1 User Classes and Characteristics
 In our project we arrange a beautiful wedding event for the people. All the
 weddings of their choice are arranged for different classes of people. Different
@@ -97,6 +116,8 @@ send for their services, and definitely they will give feed-backs.
 
 
 ## 3 Requirements
+
+
 ### 3.1 Functional Requirements
 
 Car renting: In this project users/clients can rent a car at different times for
