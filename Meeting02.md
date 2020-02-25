@@ -27,6 +27,7 @@ Discussions: We discussed about which programming language and framework we are 
 Decisions: For framework we selected JQuery, PHP, BootStrap, HTML/XML, CSS and Java for the programming language (Database Admin = MySQL)
 
 Actions: 
+
 Coding Standard-----MK,Sl----28/02/2020 (Deadline)
 
 Documentation tools----SS,SD----28/02/2020 (Deadline)
