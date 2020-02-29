@@ -57,6 +57,7 @@ Use Case Name: Photography
 Actor: Clients
 
 Scenario: 
+
 1.Input user ID and password to log in.
 2.Visit photography.
 3.Choose what kind of photography service is needed (wedding or model or etc).
@@ -64,14 +65,17 @@ Scenario:
 5.Confirm a deal.
 
 Exception:
+
 1.Required page not found.
 2.Credentials are invalid. 
 
 Pre-condition:
+
 1.URL of “Photography” page from web browser.
 2.The clients has permission to use this feature.
 
 Post-condition:
+
 1.Successful: Successfully set a deal.
 2.Unsuccessful: Stays in the same page showing error massage.
 3.Exception: Credentials are invalid three times.
@@ -84,20 +88,24 @@ Use Case Name: Henna design
 Actor: Clients
 
 Scenario: 
+
 1.Input user ID and password to log in.
 2.Visit the henna designing features.
 3.Read terms and conditions.
 4.Confirm a deal.
 
 Exception:
+
 1.Required page not found.
 2.Credentials are invalid. 
 
 Pre-condition:
+
 1.URL of “Henna design” page from web browser.
 2.The clients has permission to use this feature.
 
 Post-condition:
+
 1.Successful: Successfully set a deal.
 2.Unsuccessful: Stays in the same page showing error massage.
 3.Exception: Credentials are invalid three times.
@@ -110,6 +118,7 @@ Use case Name: Booking car
 Actor: User/Clients
 
 Scenario: 
+
 1.Input user ID, password to log in user domain.
 2.Visit car renting category.
 3.Chose single or multiple car for using & confirm it.
@@ -118,9 +127,11 @@ Exception:
 2.No database connection.
 
 Pre-condition:
+
    1.URL of “Car renting service” hyperlink page.
 
 Post-condition:
+
 1.Successful: Booking car successfully.
 2.Unsuccessful: Stay in same page, showing unsuccessful message.
 3.Exception: Stay in same page if possible.
@@ -132,19 +143,23 @@ Use case Name: Ordering food
 
 Actor: User/Clients
 
-Scenario: 
+Scenario:
+ 
 1.Input user ID, password to log in user domain.
 2.Visit food category.
 3.Choose one or multiple food item & confirm it.
 
 Exception:
+
 1.Required page not found.
 2.No database connection.
 
 Pre-condition:
+
    1.URL of “Food catering service” hyperlink page.
 
 Post-condition:
+
 1.Successful: Order food item successfully.
 2.Unsuccessful: Stay in same page, showing unsuccessful message.
 3.Exception: Stay in same page if possible.
@@ -157,18 +172,22 @@ Use case Name: Wedding shopping
 Actor: User/Clients
 
 Scenario: 
+
 1.Input user ID, password to log in user domain.
 2.Visit “wedding shopping” category.
 3.Chose single or multiple product (saree, Sherwani, shoes and jewelry) to add chart and confirm it.
 
 Exception:
+
 1.Required page not found.
 2.No database connection.
 
 Pre-condition:
+
    1.URL of “Wedding shopping” hyperlink page.
 
 Post-condition:
+
 1.Successful: product buy successfully.
 2.Unsuccessful: Stay in same page, showing unsuccessful message.
 3.Exception: Stay in same page if possible.
@@ -181,18 +200,22 @@ Use case Name: Convention hall reservation
 Actor: User/Clients
 
 Scenario: 
+
 1.Input user ID, password to log in user domain.
 2.Visit “convention hall reservation” category.
 3.Choose one or multiple hall for reservation & confirm it.
 
 Exception:
+
 1.Required page not found.
 2.No database connection.
 
 Pre-condition:
+
    1.URL of “convention hall reservation” hyperlink page.
 
 Post-condition:
+
 1.Successful: convention hall reservation successfully.
 2.Unsuccessful: Stay in same page, showing unsuccessful message.
 3.Exception: Stay in same page if possible.
