@@ -57,9 +57,9 @@ Use Case Name: Photography
 Actor: Clients
 
 Scenario: 
-1.Input user ID and password to log in 
-2.Visit photography 
-3.Choose what kind of photography service is needed (wedding or model or etc)
+1.Input user ID and password to log in.
+2.Visit photography.
+3.Choose what kind of photography service is needed (wedding or model or etc).
 4.Read terms and conditions.
 5.Confirm a deal.
 
