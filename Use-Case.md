@@ -69,7 +69,7 @@ unsuccessful message.
 
 5.Confirm a deal.
 
-Exception:
+**Exception**:
 
 1.Required page not found.
 
