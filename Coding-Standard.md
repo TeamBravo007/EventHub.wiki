@@ -181,4 +181,57 @@ function testFunc($num1, $num2) {
 
 **Note:** The above rules are provided just to make the code easily understandable and to manage the code easily. There will not be any specific error in case of violation of the rules mentioned above. However, it is highly recommended to follow the above convention to improve the overall quality of code from a developer’s perspective.
 
+
+##jQuery C0ding Standard
+
+ We provide all additional functionality as plugins.
+
+General Rules
+Use the short notation ($) to summon all jQuery methods:
+
+$.browser.msie;
+$('#test').ourMethod();
+Don’t use the jQuery variable to summon methods.
+
+When you create plugins, use the jQuery coding style. Functions follow the standard PHP guidelines.
+
+$(window).myFunc();
+myVar = 123;
+Format inline JavaScript as follows:
+
+<script type="text/javascript">
+...
+</script>
+Try to keep inline JavaScript to a minimum. If you have to write logic in a template, then there is a problem with logic. Use inline JavaScript only to pass data from PHP to JavaScript.
+
+Connect external scripts with the {script} Smarty function
+
+{script src="js/core.js"}
+If you must load an external script with JavaScript, use ONLY the $.getScript function—it is adjusted to track the loaded scripts and to work with namespaces and third-party libraries.
+
+We store third-party JavaScript libraries in the js/lib directory. If we want to extend functionality, we write a wrapper like ceDialog.
+
+Use full notation with the reference to document for the ready event, that is summoned when the document is loaded.
+
+Right:
+
+$(document).ready(function() {
+    // do something
+    });
+or
+
+$(function() {
+      // do something
+     });
+Wrong:
+
+$(function()), $(window).ready()
+Features
+Callbacks
+Callbacks are used in AJAX requests and in many other places. If you want to pass a callback to the method of a particular object, use an anonymous function:
+
+$.ceAjax('request', url, {callback: function() {
+    obj.method();
+}});
+
                                                 
