@@ -253,8 +253,8 @@ unsuccessful message.
 **Scenario**: 
 
 
-1.Input user ID, password to log in user domain.
-2.Visit “convention hall reservation” category.  
+1.Input user ID, password to log in user domain.                                                            
+2.Visit “convention hall reservation” category.                                                                
 3.Choose one or multiple hall for reservation & confirm it.
 
 **Exception**:
