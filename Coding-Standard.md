@@ -133,7 +133,6 @@ PHP follows few rules and maintains its style of coding. As there are many coder
 <?php 
   
 $n = 5; 
-
 if ($n > 0){ 
     echo "Positive"; 
 } 
@@ -146,18 +145,16 @@ else{
   
 ?> 
 
+
 **5.	Function Calls:** While writing a function call statement, there must be no space between the function name and the opening parenthesis.
  
 **Example:**
 
 <?php 
-
-  
-echo testFunc(5, 6); 
-  
+echo testFunc(5, 6);  
 function testFunc($num1, $num2) { 
 
-   $val = $num1 + $num2;
+ $val = $num1 + $num2;
  
    return $val; 
 } 
