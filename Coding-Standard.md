@@ -22,7 +22,7 @@ Eg: Runnable, Serializable, Comparable
 Eg: print(), sleep(), setSalary()
 
 **Getter Methods:** It should be public method. Their name should be prefixed with “get”. It should not take any argument.
-Eg:        
+Eg:                                                                                                                        
 public class StudentBean{                                                                                                  
 private String name;                                                                                                       
 public String getName(){                                                                                                 
@@ -30,7 +30,7 @@ return name;
 }                                                                                                                       
 }                                                                                                                     
 
-**Setter Methods:**  It should be public method. Return Type should be void. Their name should be prefixed with “set”. It should take some argument.
+**Setter Methods:**  It should be public method. Return Type should be void. Their name should be prefixed with “set”. It should take some argument.                                                                                                
 Eg:
 public class StudentBean{                                                                                                 
 private String name;                                                                                                      
