@@ -2,7 +2,7 @@ To build an application, which is reliable, scalable and maintainable, it is imp
 
 ## By:
 **Md. Riajul Alam Khan - 1713098642 (JAVA & HTML)                                                                   
-  Md. Saiful Islam - 1721648642 (PHP & XML)**
+  Md. Saiful Islam - 1721648642 (PHP & jQuery)**
 
 
 ## JAVA Coding Standard:
