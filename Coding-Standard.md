@@ -23,41 +23,44 @@ Eg: print(), sleep(), setSalary()
 
 **Getter Methods:** It should be public method. Their name should be prefixed with “get”. It should not take any argument.
 Eg:        
-public class StudentBean{
-private String name; 
-public String getName(){
-return name;
-}
-}
+public class StudentBean{                                                                                                  
+private String name;                                                                                                       
+public String getName(){                                                                                                 
+return name;                                                                                                            
+}                                                                                                                       
+}                                                                                                                     
 
 **Setter Methods:**  It should be public method. Return Type should be void. Their name should be prefixed with “set”. It should take some argument.
 Eg:
-public class StudentBean{
-private String name;
-public void setName(String name){
-this.name=name;
-}
-}
+public class StudentBean{                                                                                                 
+private String name;                                                                                                      
+public void setName(String name){                                                                                         
+this.name=name;                                                                                                         
+}                                                                                                                     
+}                                                                                                                      
 
 **Loop Statements:**
 **for loop:** A for statement should have the following form: 
- for(int i=1;i<=10;i++){  
-        System.out.println(i);  
-    }  
+                                                                                                                           
+ for(int i=1;i<=10;i++){                                                                                                      
+        System.out.println(i);                                                                                         
+    }                                                                                                                      
 
 **while loop:** A while statement should have the following form: 
- int i=1;  
-    while(i<=10){  
-        System.out.println(i);  
-    i++;  
-    } 
+                                                                                                                  
+ int i=1;                                                                                                               
+    while(i<=10){                                                                                                        
+        System.out.println(i);                                                                                              
+    i++;                                                                                                                   
+    }                                                                                                                      
 
 **do-while loop:** A do-while statement should have the following form: 
- int i=1;  
-    do{  
-        System.out.println(i);  
-    i++;  
-    }while(i<=10);  
+                                                                                                                           
+ int i=1;                                                                                                                 
+    do{                                                                                                                    
+        System.out.println(i);                                                                                             
+    i++;                                                                                                                   
+    }while(i<=10);                                                                                                         
 
 **Line Length:** Avoid lines longer than 80 characters. Because they are not handled well by many terminals and tools.
 
