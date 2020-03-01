@@ -145,15 +145,19 @@ else{
   
 ?> 
 
-**5.	Function Calls:** While writing a function call statement, there must be no space between the function name and the opening parenthesis. 
+**5.	Function Calls:** While writing a function call statement, there must be no space between the function name and the opening parenthesis.
+ 
 **Example:**
 
 <?php 
+
   
 echo testFunc(5, 6); 
   
 function testFunc($num1, $num2) { 
-   $val = $num1 + $num2; 
+
+   $val = $num1 + $num2;
+ 
    return $val; 
 } 
   
@@ -161,13 +165,21 @@ function testFunc($num1, $num2) {
 
 
 **6.	Naming Variables :** Here are few conventions that one must follow in order to name the variables:
-	~Use of lower case letters to name the variables.
+
+	*~*Use of lower case letters to name the variables.
+
 	~Use of ‘_’ to separate the words in a variable.
+
 	~Static variable names may be started with a letter‘s’.
+
 	~Global variable names must start a with letter ‘g’.
+
 	~Use of upper-case letters to define global constants with ‘_’ as a separator.
+
 	~Block alignment: Every block of code and curly braces must be aligned.
+
 	~Short Functions: All functions and methods must limit themselves to a single page and must not be lengthy.
+
 
 **Note:** The above rules are provided just to make the code easily understandable and to manage the code easily. There will not be any specific error in case of violation of the rules mentioned above. However, it is highly recommended to follow the above convention to improve the overall quality of code from a developer’s perspective.
 
