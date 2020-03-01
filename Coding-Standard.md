@@ -33,7 +33,7 @@ return name;
 
 **Setter Methods:**  It should be public method. Return Type should be void. Their name should be prefixed with “set”. It should take some argument.   
                                                                                              
-Eg:
+Eg:                                                                                                                        
 public class StudentBean{                                                                                                 
 private String name;                                                                                                      
 public void setName(String name){                                                                                         
