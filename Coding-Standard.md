@@ -133,6 +133,7 @@ PHP follows few rules and maintains its style of coding. As there are many coder
 <?php 
   
 $n = 5; 
+
 if ($n > 0){ 
     echo "Positive"; 
 } 
@@ -166,7 +167,7 @@ function testFunc($num1, $num2) {
 
 **6.	Naming Variables :** Here are few conventions that one must follow in order to name the variables:
 
-	*~*Use of lower case letters to name the variables.
+	~Use of lower case letters to name the variables.
 
 	~Use of ‘_’ to separate the words in a variable.
 
