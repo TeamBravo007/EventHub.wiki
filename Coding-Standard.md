@@ -187,6 +187,7 @@ function testFunc($num1, $num2) {
  We provide all additional functionality as plugins.
 
 **General Rules**
+
 1.Use the short notation ($) to summon all jQuery methods:
 
 $.browser.msie;
