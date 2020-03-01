@@ -177,9 +177,9 @@ function testFunc($num1, $num2) {
 
 	~Use of upper-case letters to define global constants with ‘_’ as a separator.
 
-	**7.Block alignment:** Every block of code and curly braces must be aligned.
+**7.       Block alignment:** Every block of code and curly braces must be aligned.
 
-*8       .Short Functions:** All functions and methods must limit themselves to a single page and must not be lengthy.
+**8.       Short Functions:** All functions and methods must limit themselves to a single page and must not be lengthy.
 
 
 **Note:** The above rules are provided just to make the code easily understandable and to manage the code easily. There will not be any specific error in case of violation of the rules mentioned above. However, it is highly recommended to follow the above convention to improve the overall quality of code from a developer’s perspective.
