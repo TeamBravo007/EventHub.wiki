@@ -5,3 +5,4 @@ To build an application, which is reliable, scalable and maintainable, it is imp
 
 
 ## JAVA Coding Standard:
+## HTML & CSS Coding standard:
