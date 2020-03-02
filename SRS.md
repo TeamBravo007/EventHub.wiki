@@ -129,40 +129,40 @@ send for their services, and definitely they will give feed-backs.
 
 ### 3.1 Functional Requirements
 
-Car renting: In this project users/clients can rent a car at different times for
+**Car renting:** In this project users/clients can rent a car at different times for
 their program. This rent service not only provide car for bride-groom but also
 provide cars for wedding traveler. There are different types car are available for
 renting. We offer this service by contracting with some authorized car rental
 companies in the process of car rental service.
 
-Catering: In this project users/clients can order food at different times
+**Catering:** In this project users/clients can order food at different times
 for their event. We provided different types of dishes for wedding ceremonies
 only. In the case of serving food or ordering food, we provide this service in
 agreement with various authorized food service organizations.
 
-Decoration: In this project users/clients can order various decorative services
+**Decoration:** In this project users/clients can order various decorative services
 for their respective event. We provide different types of decorative service
 in agreement with various authorized decoration shops , brands or vendors.
 Flower Shops: In this project users/clients can order various flowers for
 their programs. We provide various flowers in agreement with various authorized
 flower shops or vendors.
 
-Convention hall: In this convention hall reservation section we will provide
+**Convention hall:** In this convention hall reservation section we will provide
 lots of convention hall and the clients will pre reserve hall as per their needs.
 They can check all details of that convention hall details which one they want
 pre-reserve for various event
 
-Weding shop: In this wedding shopping catagory we will provide saree,
+**Wedding shop:** In this wedding shopping catagory we will provide saree,
 sherowani,shoes,jwellery etc.Client can buy product as per their choice .If
 client can find any defect of that product after delivery then he/she can return
 this product.
 
-Photography: In this web we will provide photographers and service category
+**Photography:** In this web we will provide photographers and service category
 so that a user can book then as per their event need. Before set a deal
 they can check their services and offers and mark them on their services after
 all work done.
 
-Hena design: In this project a user can book henna designers so that every
+**Hena design:** In this project a user can book henna designers so that every
 ladies attending the event can have gorgeous henna design son their hands. The
 designers will provide lots of designs so that a user can choose their favourite
 designs. After having the service a user can mark them according to their
