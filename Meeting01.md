@@ -4,10 +4,10 @@
 
 **Reminders:** We will discuss about all the tools that we are going to use in the project throughout the semester. Everybody must have to gain some idea from internet about the tools.
 
-**Decisions: **
-1.Project tram in every tool (GitHUb, Slack, Trello).
-2.Whoever create e team will sent invitation to everyone.
-3.Everybody has to join team as early as possible.
+**Decisions:**                                                                                                                  
+1.Project tram in every tool (GitHUb, Slack, Trello).                                                                    
+2.Whoever create e team will sent invitation to everyone.                                                              
+3.Everybody has to join team as early as possible.                                                                         
 
 
 
