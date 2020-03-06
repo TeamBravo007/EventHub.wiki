@@ -1,2 +1,3 @@
-![ERDiagram](https://github.com/TeamBravo007/EventHub/blob/master/Screenshot_10.jpg)
+# All ER diagram
+## Car renting & food catering
 ![](https://github.com/TeamBravo007/EventHub/blob/master/Capture.PNG)
