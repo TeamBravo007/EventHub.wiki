@@ -7,3 +7,5 @@
 ![](https://github.com/TeamBravo007/EventHub/blob/master/Henna%20design%20UI.PNG)
 ## Photography section interface
 ![](https://github.com/TeamBravo007/EventHub/blob/master/photography%20UI.PNG)
+## Wedding Shop interface
+https://github.com/TeamBravo007/EventHub/blob/master/Wedding%20shop%20UI.png
