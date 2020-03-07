@@ -1,3 +1,7 @@
+# Use Case Diagram
+![](https://github.com/TeamBravo007/EventHub/blob/master/UseCaseDiagram.png)
+
+
 ## 1.
 
 **Use case Name**: Decoration
