@@ -12,6 +12,6 @@
 ![](https://github.com/TeamBravo007/EventHub/blob/master/Flower-Shop_ER.jpg)
 
 ## Decoration
-![] (https://github.com/TeamBravo007/EventHub/blob/master/Decoration_ER.jpg)
+![](https://github.com/TeamBravo007/EventHub/blob/master/Decoration_ER.jpg)
 
 
