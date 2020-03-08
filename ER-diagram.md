@@ -7,3 +7,11 @@
 
 ## Photography & Henna design
 ![](https://github.com/TeamBravo007/EventHub/blob/master/Photography%20%26%20Henna%20ER.png)
+
+## Flower-Shops
+![](https://github.com/TeamBravo007/EventHub/blob/master/Flower-Shop_ER.jpg)
+
+## Decoration
+![] (https://github.com/TeamBravo007/EventHub/blob/master/Decoration_ER.jpg)
+
+
