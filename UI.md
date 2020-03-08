@@ -17,3 +17,10 @@
 ## Photography section interface
 ![](https://github.com/TeamBravo007/EventHub/blob/master/photography%20UI.PNG)
 
+
+## Decoration section interface
+![](https://github.com/TeamBravo007/EventHub/blob/master/UI-Decoration.jpg)
+
+## Photography section interface
+![](https://github.com/TeamBravo007/EventHub/blob/master/UI-FlowerShop.jpg)
+
