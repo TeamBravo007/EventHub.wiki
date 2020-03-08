@@ -21,6 +21,6 @@
 ## Decoration section interface
 ![](https://github.com/TeamBravo007/EventHub/blob/master/UI-Decoration.jpg)
 
-## Photography section interface
+## Flower section interface
 ![](https://github.com/TeamBravo007/EventHub/blob/master/UI-FlowerShop.jpg)
 
