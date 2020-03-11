@@ -5,7 +5,7 @@
 **Reminders:** We will discuss about all the tools that we are going to use in the project throughout the semester. Also about the programming language and framework.
 
 **Decisions:**                                                                                                                  
-1.Formation of project tram in every tool (GitHUb, Slack, Trello).                                                                    
+1.Formation of project tram in every tool (GitHub, Slack, Trello).                                                                    
 2.Whoever create e team will sent invitation to everyone.                                                              
 3.Everybody has to join team as early as possible.                                                                         
 
@@ -23,7 +23,7 @@
 
 **Discussions:** Everybody have to be familiar with git, github wiki, slack and trello. All the decision about programming language and framework will be taken on the basis of voting system.
  
-**Decisions:** We will use Java, HTML, CSS, PHP as programming language and JQuery for the framework. 
+**Decisions:** We will use Java, HTML, CSS, PHP as programming language and JQuery for the framework.
 
 **Actions:**
  
