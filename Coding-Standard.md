@@ -6,6 +6,7 @@ To build an application, which is reliable, scalable and maintainable, it is imp
 
 
 ## JAVA Coding Standard:
+**Use camel case coding convention while programming. More details has given below! **
 
 **Variables:** Variable name should be noun starting with lowercase letter. If it contains multiple word then every inner word should start with uppercase.
 Eg: name, age, mobileNumber
