@@ -22,7 +22,7 @@
 
 **Discussions:** It is normal if anyone has problem with that language or framework that we selected in meeting01. He is requested to fix his problems as soon as possible. We also going to work for coding standard and documentation tool.
 
-**Decisions:** For coding standard we will follow **Camel Casing** conventions.
+**Decisions:** For coding standard we will follow **Pascal Case** conventions.
 
 **Actions:** 
 
