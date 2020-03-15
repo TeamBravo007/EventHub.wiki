@@ -6,4 +6,4 @@
 ## Photography and Henna Design Database Schema
 ![](https://github.com/TeamBravo007/EventHub/blob/master/DB-Schema(P%26HD).png)
 ## Wedding Shopping Database Schema
-https://github.com/TeamBravo007/EventHub/blob/master/BCNF%20wedding%20shop.png
+![](https://github.com/TeamBravo007/EventHub/blob/master/BCNF%20wedding%20shop.png)
