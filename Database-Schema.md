@@ -11,3 +11,5 @@
 ![](https://github.com/TeamBravo007/EventHub/blob/master/BCNF%20wedding%20shop.png)
 ##Convention Hall Reservation
 ![](https://github.com/TeamBravo007/EventHub/blob/master/BCNF%20convention%20hall.png)
+## Flower Shop Schema
+![](https://github.com/TeamBravo007/EventHub/blob/master/Screenshot%20(17).png)
