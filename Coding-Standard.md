@@ -73,49 +73,26 @@ this.name=name;
 
 **Validation:** All HTML pages should be verified against the W3C validator to ensure that the markup is well formed. It helps to weed out problems that are able to be tested via automation. 
 
-**Document Type:** The type of the document should be declared in the first line of your document. If you want consistency with lower case tags, you can use.
-Eg: <!DOCTYPE html> or <!doctype html>                                                                                
+**Document Type:** The type of the document should be declared in the first line of your document. If you want consistency with lower case tags, you can use.                                                                               
 
-**Close all Elements:** All tags should be properly closed.
-Eg:                                                                                           
- $<section>                                                                                                            
-  $<p>This is a paragraph.</p>                                                                                          
- $ <p>This is a paragraph.</p>                                                                                          
-$</section>                                                                                                           
+**Close all Elements:** All tags should be properly closed.                                                                                                          
 
-**Attributes:** All attributes should written in lowercase.HTML allows mixing uppercase and lowercase letters in attribute names. But, lowercase looks cleaner and are easier to write.
-Eg: $<div class="menu">                                                                                                    
+**Attributes:** All attributes should written in lowercase.HTML allows mixing uppercase and lowercase letters in attribute names. But, lowercase looks cleaner and are easier to write.                                                                                                 
 
-**Quotes:** According to the W3C specifications for XHTML, all attributes must have a value, and must use double or single quotes. 
-Eg: $<table class="striped">                                                                                             
+**Quotes:** According to the W3C specifications for XHTML, all attributes must have a value, and must use double or single quotes.                                                                                              
 
 **Blank Line:** Do not add blank lines without any reason. For readability, add blank lines to separate large or logical code blocks. For readability, add two spaces of indentation. Do not use the tab key.
 
 **Indentation:** As with PHP, HTML indentation should always reflect logical structure. You should use tabs and not spaces. When mixing PHP and HTML together, indent PHP blocks to match the surrounding HTML code. Closing PHP blocks should match the same indentation level as the opening block.
-Eg:                                                                                                    
-$<p>                                                                                                            
-      $Lorem ipsum                                                                                            
-        $<br> Dolor sit amet                                                                                      
-$</p>                                                                                                               
 
-**Image Attribute:** Always add the alt attribute to images. This attribute is important when the image for some reason cannot be displayed. Also, always define image width and height.                                                         
-Eg: $<img src="html5.gif" alt="HTML5" style="width:128px;height:128px">                                                  
+**Image Attribute:** Always add the alt attribute to images. This attribute is important when the image for some reason cannot be displayed. Also, always define image width and height.                                                                                                          
 
 **Code Length:** Try to avoid code lines longer than 80 characters.
 
-**Meta Data:** The $<title> element is required in HTML. Make the title as meaningful as possible.                      
-Eg:  $<title>HTML Syntax and Coding Style</title>                                                                         
+**Meta Data:** The $<title> element is required in HTML. Make the title as meaningful as possible.                                                                                             
  
-**Comments: **
-Short comments should be written on one line.                           
-Eg: $<!-- This is a comment -->                                                          
+**Comments: ** Short comments should be written on one line.                                                                                   
 
-Comments that spans more than one line, should be written like this:
-                                                      
-$<!--                                                                     
-  $This is a long comment example. This is a long comment example.                                                              
-  $This is a long comment example. This is a long comment example.                                                            
-$-->           
 
 
 
