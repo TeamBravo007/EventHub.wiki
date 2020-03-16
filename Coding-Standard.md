@@ -91,7 +91,7 @@ this.name=name;
 
 **Meta Data:** The $<title> element is required in HTML. Make the title as meaningful as possible.                                                                                             
  
-**Comments: ** Short comments should be written on one line.                                                                                   
+**Comments:** Short comments should be written on one line.                                                                                   
 
 
 
