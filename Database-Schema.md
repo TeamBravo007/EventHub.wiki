@@ -3,8 +3,10 @@
 ![](https://github.com/TeamBravo007/EventHub/blob/master/BCNF%20Car.PNG)
 ## Food catering Database Schema
 ![](https://github.com/TeamBravo007/EventHub/blob/master/BCNF%20Food.PNG)
-## Photography and Henna Design Database Schema
+## Photography Database Schema
 ![](https://github.com/TeamBravo007/EventHub/blob/master/p.png)
+## Henna Design Database Schema
+![](https://github.com/TeamBravo007/EventHub/blob/master/hd.png)
 ## Wedding Shopping Database Schema
 ![](https://github.com/TeamBravo007/EventHub/blob/master/BCNF%20wedding%20shop.png)
 ##Convention Hall Reservation
