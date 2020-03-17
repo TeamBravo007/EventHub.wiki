@@ -1,5 +1,4 @@
-
-                                            > XML documentation
+> XML documentation
 
 Introduction: XML stands for Extensible Markup Language and is a text-based markup language derived from Standard Generalized Markup Language (SGML). This documentation will teach us the basics of XML. The documentation is divided into sections such as XML Basics, Advanced XML, and XML tools. Each of these sections contain related topics with simple and useful examples.
 This reference has been prepared for beginners to help them understand the basic to advanced concepts related to XML. This document will give us enough understanding on XML from where we can take our self to a higher level of expertise. Before proceeding with this tutorial, you should have basic knowledge of HTML and JavaScript. 
