@@ -56,85 +56,88 @@ unsuccessful message.
 
 ## 3.
 
-**Use Case Name**: Photography
+**Use Case Name:** Photography
 
-**Actor**: Clients
+**Actor:** Clients (Anybody interested to have this services)
 
-**Scenario**: 
+**Scenario:** 
+1. Input user ID and password to log in 
+2. Visit the photography page 
+3. Choose what kind of photography service is needed (wedding, modeling, landscape or portrait)
+4. Check all the deals that we are offering or clients can customize any
+5. Read the terms, conditions and limitations of the service
+6. Confirm a deal
+7. Give address and phone number for security
+8. Pay the booking money via online banking 
+9. Receive the booking receipt via email
 
+**Exception:**
+1. Lack of quality image
+2. Required page not found
+3. Credentials are invalid
+4. Confusing user journey for poor browsing speed
+5. Fails W3C markup validation
+6. Slow web server
 
-1.Input user ID and password to log in.
+**Pre-condition:**
+1. URL of “Photography” page from web browser
+2. Anyone has permission to visit this feature (No age limitations)
+3. For any query, contract and deals we are open at 10:00-22:00
+4. Clients must have personal email on his name and idea about online transactions  
 
-2.Visit photography.
-
-3.Choose what kind of photography service is needed (wedding or model or etc).
-
-4.Read terms and conditions.
-
-5.Confirm a deal.
-
-**Exception**:
-
-1.Required page not found.
-
-2.Credentials are invalid. 
-
-**Pre-condition**:
-
-
-1.URL of “Photography” page from web browser.
-
-2.The clients has permission to use this feature.
-
-**Post-condition**:
-
-
-1.Successful: Successfully set a deal.
-
-2.Unsuccessful: Stays in the same page showing error massage.
-
-3.Exception: Credentials are invalid three times.
+**Post-condition:**
+**Successful#** 
+1. All conditions must test true before exiting this use case
+2. Avoid errors during construction
+3. Successfully set a deal
+**Unsuccessful#** 
+1. Stays in the same page showing error massage
+2. Unsuccessful to set a deal
+**Exception#** 
+1. Credentials are invalid over three times
 
 
 ## 4.
 
-**Use Case Name**: Henna design
+**Use Case Name:** Henna design
 
-**Actor**: Clients
+**Actor:** Clients (Anybody interested to have this services)
 
-**Scenario**: 
-
-
-1.Input user ID and password to log in.
-
-2.Visit the henna designing features.
-
-3.Read terms and conditions.
-
-4.Confirm a deal.
-
-**Exception**:
-
-
-1.Required page not found.
-
-2.Credentials are invalid. 
+**Scenario:** 
+1. Input user ID and password to log in 
+2. Visit the henna design page 
+3. Choose what kind of designing service is needed (Bridal, modern, traditional or henna-tattoo)
+4. Check all the deals that we are offering or clients can customize any
+5. Read the terms, conditions and limitations of the service
+6. Confirm a deal
+7. Give her address and phone number for security
+8. Pay the booking money via online banking 
+9. Receive the booking receipt via email 
+ 
+**Exception:**
+1. Lack of quality image
+2. Required page not found
+3. Credentials are invalid
+4. Confusing user journey for poor browsing speed
+5. Fails W3C markup validation
+6. Slow web server
 
 **Pre-condition:**
+1. URL of “Henna Design” page from web browser
+2. Anyone has permission to visit this feature (No age limitations)
+3. For any query, contract or delas we are open at 10:00-22:00
+4. Clients must have personal email on his name and idea about online transactions  
 
-
-1.URL of “Henna design” page from web browser.
-
-2.The clients has permission to use this feature.
-
-**Post-condition**:
-
-
-1.Successful: Successfully set a deal.
-
-2.Unsuccessful: Stays in the same page showing error massage.
-
-3.Exception: Credentials are invalid three times.
+**Post-condition:**
+**Successful#**
+1. All conditions must test true before exiting this use case
+2. Avoid errors during construction
+3. Successfully set a deal
+**Unsuccessful#**
+1. Stays in the same page showing error massage
+2. Unsuccessful to set a deal
+**Exception# **
+1. Credentials are invalid over three times
 
 
 ## 5.
