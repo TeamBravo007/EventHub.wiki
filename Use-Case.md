@@ -90,9 +90,11 @@ unsuccessful message.
 1. All conditions must test true before exiting this use case
 2. Avoid errors during construction
 3. Successfully set a deal
+
 **Unsuccessful#** 
 1. Stays in the same page showing error massage
 2. Unsuccessful to set a deal
+
 **Exception#** 
 1. Credentials are invalid over three times
 
@@ -130,12 +132,15 @@ unsuccessful message.
 
 **Post-condition:**
 **Successful#**
+
 1. All conditions must test true before exiting this use case
 2. Avoid errors during construction
 3. Successfully set a deal
+
 **Unsuccessful#**
 1. Stays in the same page showing error massage
 2. Unsuccessful to set a deal
+
 **Exception# **
 1. Credentials are invalid over three times
 
