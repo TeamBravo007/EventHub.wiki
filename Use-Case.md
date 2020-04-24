@@ -86,6 +86,7 @@ unsuccessful message.
 4. Clients must have personal email on his name and idea about online transactions  
 
 **Post-condition:**
+
 **Successful#** 
 1. All conditions must test true before exiting this use case
 2. Avoid errors during construction
@@ -95,7 +96,7 @@ unsuccessful message.
 1. Stays in the same page showing error massage
 2. Unsuccessful to set a deal
 
-**Exception#** 
+**Exception#**
 1. Credentials are invalid over three times
 
 
@@ -131,6 +132,7 @@ unsuccessful message.
 4. Clients must have personal email on his name and idea about online transactions  
 
 **Post-condition:**
+
 **Successful#**
 
 1. All conditions must test true before exiting this use case
@@ -141,7 +143,7 @@ unsuccessful message.
 1. Stays in the same page showing error massage
 2. Unsuccessful to set a deal
 
-**Exception# **
+**Exception#**
 1. Credentials are invalid over three times
 
 
